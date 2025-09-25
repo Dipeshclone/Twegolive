@@ -1,0 +1,80 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "share": "Share",
+    "like": "Like",
+    "comment": "Comment",
+    "upload": "Upload",
+    "retry": "Retry",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done"
+  },
+  "splash": {
+    "title": "TwegoLive",
+    "tagline": "Share Your Moments"
+  },
+  "language": {
+    "title": "Choose Your Language",
+    "subtitle": "Select your preferred language to continue"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back!",
+      "email": "Email",
+      "password": "Password",
+      "emailPlaceholder": "Enter your email",
+      "passwordPlaceholder": "Enter your password",
+      "signIn": "Sign In",
+      "signingIn": "Signing In...",
+      "forgotPassword": "Forgot Password?",
+      "noAccount": "Don't have an account? ",
+      "signUp": "Sign Up",
+      "fillAllFields": "Please fill in all fields",
+      "loginFailed": "Login Failed",
+      "invalidCredentials": "Invalid credentials"
+    }
+  },
+  "navigation": {
+    "posts": "Posts",
+    "reels": "Reels"
+  },
+  "posts": {
+    "title": "Posts",
+    "welcomePost": {
+      "title": "Welcome to TwegoLive!",
+      "content": "This is your first post. Share your thoughts and connect with others!"
+    },
+    "sunsetPost": {
+      "title": "Amazing sunset today",
+      "content": "Just captured this beautiful sunset. Nature never fails to amaze me!"
+    },
+    "actions": {
+      "share": "Share"
+    }
+  },
+  "reels": {
+    "loading": "Loading reels...",
+    "empty": "No reels available",
+    "uploadFirst": "Upload Your First Reel",
+    "comments": "Comments",
+    "commentsComingSoon": "Comments feature coming soon!",
+    "share": "Share",
+    "shareComingSoon": "Share feature coming soon!",
+    "upload": "Upload",
+    "uploadComingSoon": "Upload feature coming soon!",
+    "loginToLike": "Please login to like reels"
+  },
+  "errors": {
+    "networkError": "Network error. Please check your connection.",
+    "serverError": "Server error. Please try again later.",
+    "unknownError": "An unknown error occurred."
+  }
+}

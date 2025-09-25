@@ -1,0 +1,80 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "share": "Partager",
+    "like": "J'aime",
+    "comment": "Commenter",
+    "upload": "Télécharger",
+    "retry": "Réessayer",
+    "back": "Retour",
+    "next": "Suivant",
+    "done": "Terminé"
+  },
+  "splash": {
+    "title": "TwegoLive",
+    "tagline": "Partagez vos moments"
+  },
+  "language": {
+    "title": "Choisissez votre langue",
+    "subtitle": "Sélectionnez votre langue préférée pour continuer"
+  },
+  "auth": {
+    "login": {
+      "title": "Bon retour !",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "emailPlaceholder": "Entrez votre e-mail",
+      "passwordPlaceholder": "Entrez votre mot de passe",
+      "signIn": "Se connecter",
+      "signingIn": "Connexion en cours...",
+      "forgotPassword": "Mot de passe oublié ?",
+      "noAccount": "Vous n'avez pas de compte ? ",
+      "signUp": "S'inscrire",
+      "fillAllFields": "Veuillez remplir tous les champs",
+      "loginFailed": "Échec de la connexion",
+      "invalidCredentials": "Identifiants invalides"
+    }
+  },
+  "navigation": {
+    "posts": "Publications",
+    "reels": "Reels"
+  },
+  "posts": {
+    "title": "Publications",
+    "welcomePost": {
+      "title": "Bienvenue sur TwegoLive !",
+      "content": "Ceci est votre première publication. Partagez vos pensées et connectez-vous avec les autres !"
+    },
+    "sunsetPost": {
+      "title": "Coucher de soleil incroyable aujourd'hui",
+      "content": "Je viens de capturer ce magnifique coucher de soleil. La nature ne cesse de m'émerveiller !"
+    },
+    "actions": {
+      "share": "Partager"
+    }
+  },
+  "reels": {
+    "loading": "Chargement des reels...",
+    "empty": "Aucun reel disponible",
+    "uploadFirst": "Téléchargez votre premier reel",
+    "comments": "Commentaires",
+    "commentsComingSoon": "Fonctionnalité de commentaires bientôt disponible !",
+    "share": "Partager",
+    "shareComingSoon": "Fonctionnalité de partage bientôt disponible !",
+    "upload": "Télécharger",
+    "uploadComingSoon": "Fonctionnalité de téléchargement bientôt disponible !",
+    "loginToLike": "Veuillez vous connecter pour aimer les reels"
+  },
+  "errors": {
+    "networkError": "Erreur de réseau. Veuillez vérifier votre connexion.",
+    "serverError": "Erreur du serveur. Veuillez réessayer plus tard.",
+    "unknownError": "Une erreur inconnue s'est produite."
+  }
+}

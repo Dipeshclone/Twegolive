@@ -1,0 +1,80 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "share": "Teilen",
+    "like": "Gefällt mir",
+    "comment": "Kommentieren",
+    "upload": "Hochladen",
+    "retry": "Erneut versuchen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "done": "Fertig"
+  },
+  "splash": {
+    "title": "TwegoLive",
+    "tagline": "Teile deine Momente"
+  },
+  "language": {
+    "title": "Sprache auswählen",
+    "subtitle": "Wähle deine bevorzugte Sprache, um fortzufahren"
+  },
+  "auth": {
+    "login": {
+      "title": "Willkommen zurück!",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "emailPlaceholder": "Gib deine E-Mail ein",
+      "passwordPlaceholder": "Gib dein Passwort ein",
+      "signIn": "Anmelden",
+      "signingIn": "Anmeldung läuft...",
+      "forgotPassword": "Passwort vergessen?",
+      "noAccount": "Hast du kein Konto? ",
+      "signUp": "Registrieren",
+      "fillAllFields": "Bitte fülle alle Felder aus",
+      "loginFailed": "Anmeldung fehlgeschlagen",
+      "invalidCredentials": "Ungültige Anmeldedaten"
+    }
+  },
+  "navigation": {
+    "posts": "Beiträge",
+    "reels": "Reels"
+  },
+  "posts": {
+    "title": "Beiträge",
+    "welcomePost": {
+      "title": "Willkommen bei TwegoLive!",
+      "content": "Dies ist dein erster Beitrag. Teile deine Gedanken und verbinde dich mit anderen!"
+    },
+    "sunsetPost": {
+      "title": "Wunderbarer Sonnenuntergang heute",
+      "content": "Habe gerade diesen wunderschönen Sonnenuntergang eingefangen. Die Natur begeistert mich immer wieder!"
+    },
+    "actions": {
+      "share": "Teilen"
+    }
+  },
+  "reels": {
+    "loading": "Reels werden geladen...",
+    "empty": "Keine Reels verfügbar",
+    "uploadFirst": "Lade dein erstes Reel hoch",
+    "comments": "Kommentare",
+    "commentsComingSoon": "Kommentarfunktion kommt bald!",
+    "share": "Teilen",
+    "shareComingSoon": "Teilfunktion kommt bald!",
+    "upload": "Hochladen",
+    "uploadComingSoon": "Upload-Funktion kommt bald!",
+    "loginToLike": "Bitte melde dich an, um Reels zu liken"
+  },
+  "errors": {
+    "networkError": "Netzwerkfehler. Bitte überprüfe deine Verbindung.",
+    "serverError": "Serverfehler. Bitte versuche es später noch einmal.",
+    "unknownError": "Ein unbekannter Fehler ist aufgetreten."
+  }
+}
