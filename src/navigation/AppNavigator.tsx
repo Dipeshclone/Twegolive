@@ -7,12 +7,14 @@ import AuthNavigator from './AuthNavigator';
 import MainNavigator from './MainNavigator';
 import SplashScreen from '../screens/SplashScreen';
 import LanguageScreen from '../screens/LanguageScreen';
+import OnboardingScreen from '../screens/OnboardingScreen';
 import { NAVIGATION_SCREENS } from '../constants';
 
 const Stack = createStackNavigator();
 
 const AppNavigator: React.FC = () => {
-  const { isAuthenticated, loading, splashCompleted } = useSelector((state: RootState) => state.auth);
+  const { isAuthenticated, loading, splashCompleted, onboardingCompleted } = useSelector((state: RootState) => state.auth);
+  
   // Show splash screen while loading or splash not completed
   if (loading || !splashCompleted) {
     return <SplashScreen />;
@@ -25,10 +27,17 @@ const AppNavigator: React.FC = () => {
           headerShown: false,
           gestureEnabled: false,
         }}
-        initialRouteName={NAVIGATION_SCREENS.LANGUAGE}
+        initialRouteName={!onboardingCompleted ? NAVIGATION_SCREENS.ONBOARDING : NAVIGATION_SCREENS.LANGUAGE}
       >
         {!isAuthenticated ? (
           <>
+            {!onboardingCompleted && (
+              <Stack.Screen 
+                name={NAVIGATION_SCREENS.ONBOARDING} 
+                component={OnboardingScreen}
+                options={{ gestureEnabled: false }}
+              />
+            )}
             <Stack.Screen 
               name={NAVIGATION_SCREENS.LANGUAGE} 
               component={LanguageScreen}

@@ -12,6 +12,7 @@ export const COLORS = {
   success: '#27AE60',
   warning: '#F39C12',
   info: '#3498DB',
+  blue: '#007AFF', // Added for onboarding buttons
 };
 
 export const FONTS = {
@@ -69,6 +70,7 @@ export const STORAGE_CONFIG = {
 
 export const NAVIGATION_SCREENS = {
   SPLASH: 'Splash',
+  ONBOARDING: 'Onboarding', // Added onboarding screen
   LANGUAGE: 'Language',
   LOGIN: 'Login',
   MAIN: 'Main',

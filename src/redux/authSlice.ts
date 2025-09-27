@@ -16,6 +16,7 @@ interface AuthState {
   loading: boolean;
   error: string | null;
   splashCompleted: boolean;
+  onboardingCompleted: boolean; // Added onboarding state
 }
 
 const initialState: AuthState = {
@@ -25,6 +26,7 @@ const initialState: AuthState = {
   loading: true, // Start with loading true to show splash
   error: null,
   splashCompleted: false,
+  onboardingCompleted: false, // Added onboarding state
 };
 
 // Async thunks
@@ -63,6 +65,14 @@ export const completeSplash = createAsyncThunk(
   }
 );
 
+// Action to complete onboarding
+export const completeOnboarding = createAsyncThunk(
+  'auth/completeOnboarding',
+  async () => {
+    return true;
+  }
+);
+
 const authSlice = createSlice({
   name: 'auth',
   initialState,
@@ -79,6 +89,9 @@ const authSlice = createSlice({
       state.splashCompleted = true;
       state.loading = false;
     },
+    setOnboardingCompleted: (state) => { // Added onboarding completion action
+      state.onboardingCompleted = true;
+    },
   },
   extraReducers: (builder) => {
     builder
@@ -86,6 +99,10 @@ const authSlice = createSlice({
       .addCase(completeSplash.fulfilled, (state) => {
         state.splashCompleted = true;
         state.loading = false;
+      })
+      // Complete onboarding
+      .addCase(completeOnboarding.fulfilled, (state) => {
+        state.onboardingCompleted = true;
       })
       // Login
       .addCase(loginUser.pending, (state) => {
@@ -114,5 +131,5 @@ const authSlice = createSlice({
   },
 });
 
-export const { clearError, setCredentials, setSplashCompleted } = authSlice.actions;
+export const { clearError, setCredentials, setSplashCompleted, setOnboardingCompleted } = authSlice.actions;
 export default authSlice.reducer;

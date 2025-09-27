@@ -6,6 +6,7 @@ import { AppDispatch } from '../redux/store';
 import { completeSplash } from '../redux/authSlice';
 import { COLORS, FONTS, SIZES } from '../constants';
 import { isRTL } from '../locales/i18n';
+import { LinearGradient } from 'expo-linear-gradient';
 
 const { width, height } = Dimensions.get('window');
 
@@ -20,6 +21,10 @@ const SplashScreen: React.FC = () => {
 
   return (
     <View style={[styles.container, isRTL() && styles.rtlContainer]}>
+      <LinearGradient
+        colors={['#3059a9', '#a442a7']} // Customize gradient colors
+        style={styles.gradient}
+      >
       <View style={styles.content}>
         <Text style={styles.logo}>{t('splash.title')}</Text>
         <Text style={styles.tagline}>{t('splash.tagline')}</Text>
@@ -27,6 +32,7 @@ const SplashScreen: React.FC = () => {
       <View style={styles.loadingContainer}>
         <View style={styles.loadingBar} />
       </View>
+      </LinearGradient>
     </View>
   );
 };
@@ -34,12 +40,17 @@ const SplashScreen: React.FC = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: COLORS.primary,
-    justifyContent: 'center',
-    alignItems: 'center',
+    // backgroundColor: COLORS.primary,
+    // justifyContent: 'center',
+    // alignItems: 'center',
   },
   rtlContainer: {
     // RTL specific styles can be added here
+  },
+  gradient: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   content: {
     alignItems: 'center',
